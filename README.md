@@ -1,1 +1,1 @@
-This is my portofolio weebsite
+This is my portofolio website
